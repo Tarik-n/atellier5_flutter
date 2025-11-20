@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'page_info.dart';
+import 'page_profil.dart';
 
 class PageAccueil extends StatelessWidget {
   const PageAccueil({super.key});
@@ -9,14 +10,29 @@ class PageAccueil extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text("Page d'accueil")),
       body: Center(
-        child: ElevatedButton(
-          onPressed: () {
-            Navigator.push(
-              context,
-              MaterialPageRoute(builder: (context) => const PageInfos()),
-            );
-          },
-          child: const Text("Allez à la page Infos."),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const PageInfos()),
+                );
+              },
+              child: const Text("Allez à la page Infos."),
+            ),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => const PageProfil()),
+                );
+              },
+              child: const Text("Allez à la page Profil."),
+            ),
+          ],
         ),
       ),
     );
