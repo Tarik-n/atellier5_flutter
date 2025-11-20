@@ -1,20 +1,13 @@
 import 'package:flutter/material.dart';
 
 class PageAccueil extends StatelessWidget {
-  PageAccueil({super.key});
+  const PageAccueil({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(title: Text("Page d'accueil")),
-        body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [Text("Bienvenue sur la page d'accueil !")],
-          ),
-        ),
-      ),
+    return Scaffold(
+      appBar: AppBar(title: const Text("Page d'accueil")),
+      body: const Center(child: Text("Bienvenue sur la page d'accueil !")),
     );
   }
 }
